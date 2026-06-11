@@ -1,6 +1,10 @@
-# chipathon-2026-gf180mcu-padring
+# chipathon-2026-gf180mcu-hybrid-bpu
 
-Chipathon 2026 workshop fork of the wafer-space `gf180mcu-project-template`.
+Overview : A hybrid branch predictor IP that combines a low latency fast predictor with a high accuracy TAGE based predictor. The fast predictor uses a BTB, bimodal predictor, loop predictor, and RAS to generate branch target and direction predictions within a single clock cycle. A three stage pipelined TAGE predictor validates and corrects conditional branch predictions when necessary, reducing misprediction penalties and improving overall processor performance. The design also incorporates power saving techniques by bypassing the TAGE pipeline for calls, returns, jumps, and high confidence loop predictions.
+
+Detailed Proposal - [Slides](https://docs.google.com/presentation/d/1cxI7Kn2h0MIzXQseCrEQybDU38aCSuH2Rj0j1YcDy-Y/edit?usp=sharing)
+
+<!-- Chipathon 2026 workshop fork of the wafer-space `gf180mcu-project-template`.
 Adds a new LibreLane slot, `workshop`, that mirrors Juan Moya's
 standalone workshop padring as a native LibreLane slot definition so
 participants can take the flow all the way to GDS with the stock
@@ -150,4 +154,4 @@ truth - this fork *is* those six files.
 
 Apache-2.0, inherited from upstream. See `LICENSE` for the full text,
 `NOTICE` for attribution of third-party material, and `AUTHORS.md`
-for the list of copyright holders.
+for the list of copyright holders. -->
